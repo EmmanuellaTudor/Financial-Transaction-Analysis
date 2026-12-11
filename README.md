@@ -17,9 +17,6 @@ This project involves the analysis and visualization of financial transaction da
 - Transaction amounts by payment method and transaction type
 - Transaction amounts over time
 
-## Dashboard Preview
-![Financial Transaction Analysis Dashboard](financial-transaction-dashboard.png)
-
 ## Project Files
 - `.pbix` — Power BI dashboard file.
 - `.png` — Screenshot of the completed dashboard.
